@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Mediation Services & Conflict Resolution | Robert Harrington Jr.</title>
+<meta name="description" content="Explore Harrington Mediation LLC services, mediation fees, consultation scheduling, conflict coaching, and conflict literacy education in Baltimore, Maryland.">
 
 <style>
 :root {
@@ -366,7 +367,7 @@ button:hover {
 </div>
 <div class="universal-menu">
 
-    <button class="menu-toggle" id="menu-toggle">
+    <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="menu-panel" aria-expanded="false">
         ☰ Menu
     </button>
 
@@ -377,6 +378,8 @@ button:hover {
     <a href="/organizations/">Organizations &amp; Businesses</a>
     <a href="/notary/">Maryland Notary</a>
     <a href="/learning-library/">Learning Library</a>
+    <a href="/mediation-stewardship/">Mediation Stewardship Project</a>
+    <a href="/client-portal/">Client Portal</a>
     <a href="/excursions/">Harrington Excursions</a>
     <a href="/#publications">Publications</a>
     <a href="/#contact">Contact</a>
@@ -395,7 +398,7 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
 <section class="intro-panel">
 
   <p>
-    Conflict can be difficult to navigate alone. Harrington Mediation provides a structured, professional space for individuals, families, organizations, and communities to engage conflict with greater clarity, communication, and understanding.
+    Conflict can be difficult to navigate alone. Harrington Mediation LLC provides a structured, professional space for individuals, families, organizations, and communities to engage conflict with greater clarity, communication, and understanding.
   </p>
 
   <p>
@@ -429,6 +432,16 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
                 <span>Maryland notarial services by appointment.</span>
             </a>
 
+            <a href="/mediation-stewardship/" class="service-hub-card">
+                <strong>Mediation Stewardship Project</strong>
+                <span>Conflict literacy education, workshops, youth programming and professional development.</span>
+            </a>
+
+            <a href="/client-portal/" class="service-hub-card">
+                <strong>Client Portal</strong>
+                <span>Access client documents, scheduling and onboarding resources.</span>
+            </a>
+
         </div>
 
     </div>
@@ -445,6 +458,7 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
 
   <a href="https://calendly.com/harringtonmediation-jqxw/30min"
      target="_blank"
+     rel="noopener noreferrer"
      class="request-button"
      style="margin-left:12px;">
     Schedule Consultation
@@ -458,9 +472,6 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
 
 </div>
 
-  </section>
-
-  
   <section id="fees-scheduling">
 
     <h2>Fees &amp; Scheduling</h2>
@@ -554,11 +565,11 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
     <summary>Is mediation confidential?</summary>
 
     <p>
-      Yes. Mediation is generally confidential. Confidentiality primarily applies from the mediator to the participants.
+      Mediation is generally confidential, subject to applicable law, participant agreements, and recognized exceptions. The mediator’s confidentiality obligations and the participants’ obligations may differ.
     </p>
 
     <p>
-      Exceptions may exist where disclosure is required by law or necessary to address serious safety concerns.
+      Exceptions may exist where disclosure is required or permitted by applicable law, including certain serious safety concerns. The applicable confidentiality agreement explains the obligations and limitations of the process.
     </p>
   </details>
 
@@ -641,7 +652,7 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
   <div class="panel">
 
     <p>
-    Harrington Mediation is grounded in professional training, community mediation service, and a commitment to transformative conflict resolution.
+    Harrington Mediation LLC is an established Maryland limited liability company grounded in professional training, community mediation service, and a commitment to transformative conflict resolution.
 </p>
 
     <p>
@@ -660,6 +671,8 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
 
   </div>
 
+</section>
+
   <section id="conflict-coaching">
 
     <h2>Conflict Coaching</h2>
@@ -674,6 +687,7 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
             <a href="../Conflict-coaching/">
                 Visit Conflict Coaching →
             </a>
+        </p>
 
     </div>
 
@@ -707,7 +721,7 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
 
     <p>
 
-    Support is available for law firms, nonprofits, businesses, churches, schools, housing providers, and community organizations.
+    Mediation, conflict literacy education, workplace professional development, and customized instructional services are available for law firms, nonprofits, businesses, churches, schools, housing providers, government agencies, and community organizations.
 
 </p>
 
@@ -833,6 +847,8 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
         <input
           type="checkbox"
           id="consent"
+          name="Consent"
+          value="Acknowledged"
           required
         >
 
@@ -880,6 +896,26 @@ Professional mediation, conflict-resolution support, consultation scheduling, an
   </a>
 </div>
 
+
+  
+<section class="share-page">
+    <h2>Share This Page</h2>
+
+    <p>
+        If you know someone who could benefit from learning more about mediation services,
+        feel free to share this page.
+    </p>
+
+    <p class="share-link">
+        <a href="#" id="share-page-link">
+            🔗 Share This Page
+        </a>
+    </p>
+</section>
+  
+  <div class="return-home">
+  <a href="/">← Return to Homepage</a>
+</div>  
 <script>
 
 const mediationForm =
@@ -963,8 +999,12 @@ if (sharePageLink) {
                 console.log("Share cancelled or unavailable.");
             }
         } else {
-            await navigator.clipboard.writeText(window.location.href);
-            alert("Page link copied.");
+            try {
+                await navigator.clipboard.writeText(window.location.href);
+                alert("Page link copied.");
+            } catch (error) {
+                window.prompt("Copy this page link:", window.location.href);
+            }
         }
     });
    }
@@ -973,28 +1013,10 @@ const menuPanel = document.getElementById("menu-panel");
 
 if (menuToggle && menuPanel) {
     menuToggle.addEventListener("click", function () {
-        menuPanel.classList.toggle("open");
+        const isOpen = menuPanel.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
 }
 </script>
-  
-<section class="share-page">
-    <h2>Share This Page</h2>
-
-    <p>
-        If you know someone who could benefit from learning more about mediation services,
-        feel free to share this page.
-    </p>
-
-    <p class="share-link">
-        <a href="#" id="share-page-link">
-            🔗 Share This Page
-        </a>
-    </p>
-</section>
-  
-  <div class="return-home">
-  <a href="/">← Return to Homepage</a>
-</div>  
 </body>
 </html>
