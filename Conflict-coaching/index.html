@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<meta name="description" content="Comfortable one-on-one conflict coaching with Harrington Mediation LLC, in person or virtually, with flexible scheduling and a 24-hour conflict support line.">
 <title>Conflict Coaching | Harrington Mediation</title>
 
 <style>
@@ -253,6 +254,12 @@ summary {
     color: var(--gold);
 }
   
+/* Additional accessible action links and support notice */
+.request-button { display: inline-block; background: var(--gold); color: var(--paper); text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: bold; margin: 6px; }
+.support-number { font-size: 1.5rem; font-weight: bold; color: var(--ink); }
+.safety-notice { border-top: 1px solid var(--soft-gold); margin-top: 22px; padding-top: 16px; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.action-card { overflow-wrap: anywhere; }
 </style>
 </head>
 
@@ -263,7 +270,7 @@ summary {
 </div>
 
 <div class="universal-menu">
-    <button class="menu-toggle" id="menu-toggle">
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="menu-panel" aria-expanded="false">
         ☰ Menu
     </button>
 
@@ -274,6 +281,7 @@ summary {
         <a href="/organizations/">Organizations &amp; Businesses</a>
         <a href="/notary/">Maryland Notary</a>
         <a href="/learning-library/">Learning Library</a>
+        <a href="/mediation-stewardship/">Mediation Stewardship Project</a>
         <a href="/client-portal/">Client Portal</a>
         <a href="/#contact">Contact</a>
     </div>
@@ -284,86 +292,98 @@ summary {
 <h1>Conflict Coaching</h1>
 
 <p class="subtitle">
-Professional One-on-One Conflict Support
+Professional One-on-One Conflict Support — In Person or Virtually
 </p>
 
 <section id="quick-start">
-    <div class="panel">
-        <p>
-            Conflict Coaching is a private one-on-one service for people who want support preparing for difficult conversations, understanding conflict more clearly, and strengthening communication before taking the next step.
-        </p>
-
-        <p>
-            This service may be helpful when mediation is not yet possible, when only one person is ready to begin, or when you need space to think carefully before engaging another person.
-        </p>
-
-        <p class="philosophy-line">
-            Understanding Precedes Resolution.
-        </p>
+  <div class="panel">
+    <p>Conflict Coaching provides a comfortable, supportive environment where individuals can openly discuss conflict, explore their concerns, strengthen communication skills, and consider meaningful ways forward.</p>
+    <p>Sessions are conducted one-on-one, at a comfortable conversational pace, allowing you the time and space to express yourself, reflect on your circumstances, and explore your options without pressure or judgment.</p>
+    <p>Whether you are experiencing an ongoing disagreement, preparing for a difficult conversation, navigating a challenging relationship, or simply seeking greater clarity, Conflict Coaching offers an opportunity to work through those concerns together.</p>
+    <p>Sessions are available in person or virtually, with flexible scheduling arrangements.</p>
+    <p class="philosophy-line">Understanding Precedes Resolution.</p>
+  </div>
+</section>
+<section id="support-line">
+  <h2>24-Hour Conflict Support Line</h2>
+  <div class="panel">
+    <div class="center">
+      <p>Experiencing conflict and need someone to talk to?</p>
+      <p><a class="support-number" href="tel:+14436805576">443-680-5576</a></p>
+      <p>Calls accepted 24 hours a day, seven days a week. Immediate assistance cannot be guaranteed.</p>
+      <a class="request-button" href="tel:+14436805576">Call the Conflict Support Line</a>
     </div>
+    <div class="safety-notice">
+      <h3>Important Safety Notice</h3>
+      <p>If you are experiencing an emergency, are in immediate danger, or require police, fire or emergency medical assistance, please call <a href="tel:911"><strong>911</strong></a>.</p>
+      <p>For suicide or mental health crisis support, call or text <a href="tel:988"><strong>988</strong></a>.</p>
+      <p>The Conflict Support Line is not an emergency response or crisis intervention service. Do not wait for a response from Harrington Mediation when emergency assistance is needed.</p>
+      <p>The support line is separate from scheduled professional Conflict Coaching appointments.</p>
+    </div>
+  </div>
 </section>
 
 <section id="quick-actions">
-
-    <h2>Quick Actions</h2>
-
-    <div class="action-grid">
-
-        <div class="action-card">
-            <h3>Request Information</h3>
-            <p>Have questions before beginning?</p>
-            <a href="#faq">Frequently Asked Questions</a>
-        </div>
-
-        <div class="action-card">
-            <h3>Complete Intake</h3>
-            <p>Access client documents and intake forms.</p>
-            <a href="/client-portal/#conflict-coaching">Client Portal</a>
-        </div>
-
-        <div class="action-card">
-            <h3>Schedule Session</h3>
-            <p>Book your consultation through Calendly.</p>
-            <a href="https://calendly.com/harringtonmediation-jqxw/30min" target="_blank" rel="noopener">Calendly</a>
-        </div>
-
-        <div class="action-card">
-            <h3>Pay Online</h3>
-            <p>Secure online payment portal.</p>
-            <a href="../pay/">Payment Center</a>
-        </div>
-
+  <h2>Quick Actions</h2>
+  <div class="action-grid">
+    <div class="action-card">
+      <h3>Talk With Robert</h3>
+      <p>Contact Harrington Mediation directly.</p>
+      <a href="tel:+14436805576">Call Now</a>
     </div>
-
+    <div class="action-card">
+      <h3>Schedule a Consultation</h3>
+      <p>Arrange a time to discuss your needs.</p>
+      <a href="https://calendly.com/harringtonmediation-jqxw/30min" target="_blank" rel="noopener noreferrer">Schedule</a>
+    </div>
+    <div class="action-card">
+      <h3>Information Packet</h3>
+      <p>Learn more about Conflict Coaching.</p>
+      <a href="../HC-Information-Packet.pdf">View PDF</a>
+    </div>
+    <div class="action-card">
+      <h3>Client Portal</h3>
+      <p>Explore onboarding and client resources.</p>
+      <a href="/client-portal/#conflict-coaching">Visit Portal</a>
+    </div>
+  </div>
 </section>
 
 <section id="what-is-conflict-coaching">
+  <h2>What Is Conflict Coaching?</h2>
+  <div class="panel">
+    <p>Conflict Coaching is a private, one-on-one service that helps individuals better understand conflict, strengthen communication, prepare for difficult conversations, and determine appropriate next steps.</p>
+    <p>Unlike mediation, Conflict Coaching involves only one participant. The coach maintains a nonjudgmental, nonpartisan approach, avoids assumptions about absent parties, and respects your self-determination.</p>
+    <p>The purpose is not to tell you what decisions to make. The purpose is to help you think more clearly about the conflict you are experiencing, recognize additional possibilities, and prepare yourself for productive conversations.</p>
 
-    <h2>What is Conflict Coaching?</h2>
+  </div>
+</section>
+<section id="session-experience">
+  <h2>What a Session Looks Like</h2>
+  <div class="panel">
+    <p>Conflict Coaching is designed to feel like a meaningful, professional conversation rather than a formal interview or evaluation.</p>
+<h3>One-on-One Conversation</h3>    <p>Meet individually with Robert Harrington Jr. in an environment that encourages open and respectful dialogue.</p>
+<h3>A Comfortable Pace</h3>    <p>Take the time you need to express your thoughts, organize your concerns and reflect on your experiences.</p>
+<h3>Individualized Support</h3>    <p>Each conversation is guided by your circumstances, concerns, priorities and personal objectives.</p>
+<h3>No Pressure to Reach a Resolution</h3>    <p>You remain responsible for your decisions. There is no requirement to reach an agreement, contact another person or take immediate action.</p>
+<h3>Flexible Scheduling</h3>    <p>Appointments are arranged according to individual needs and mutual availability.</p>
 
-    <div class="panel">
-        <p>
-            Conflict Coaching is a private, one-on-one service that helps individuals better understand conflict,
-            strengthen communication, prepare for difficult conversations, and determine appropriate next steps.
-        </p>
+  </div>
+</section>
+<section id="appointment-options">
+  <h2>In-Person and Virtual Sessions</h2>
+  <div class="panel">
+<div class="two-column"><div><h3>In-Person Sessions</h3>    <p>Meet face-to-face at a mutually agreed, appropriate location in Baltimore or surrounding communities that supports privacy and comfortable conversation.</p>
+</div><div><h3>Virtual Sessions</h3>    <p>Participate remotely from a comfortable and private location using an agreed virtual meeting platform.</p>
+</div></div>    <p>Morning, afternoon, evening and weekend appointments may be arranged subject to availability.</p>
 
-        <p>
-            Unlike mediation, Conflict Coaching involves only one participant while maintaining the same commitment
-            to neutrality, participant self-determination, respectful communication, and thoughtful dialogue.
-        </p>
-
-        <p>
-            The purpose is not to tell you what decisions to make.
-            The purpose is to help you think more clearly about the conflict you are experiencing,
-            recognize additional possibilities, and prepare yourself for productive conversations.
-        </p>
-    </div>
-
+  </div>
 </section>
 
 <section id="who-benefits">
 
     <h2>Who May Benefit?</h2>
+    <p>You do not need to be involved in a serious dispute to benefit from Conflict Coaching.</p>
 
     <div class="two-column">
 
@@ -374,6 +394,8 @@ Professional One-on-One Conflict Support
                 <li>Co-parenting communication</li>
                 <li>Neighbor disputes</li>
                 <li>Organizational conflict</li>
+                <li>Difficult personal decisions and competing priorities</li>
+                <li>Relationship concerns and boundaries</li>
             </ul>
         </div>
 
@@ -384,6 +406,8 @@ Professional One-on-One Conflict Support
                 <li>Preparing for mediation</li>
                 <li>Communication breakdowns</li>
                 <li>High-conflict relationships</li>
+                <li>Expressing individual needs and expectations</li>
+                <li>Preparing for negotiation</li>
             </ul>
         </div>
 
@@ -408,6 +432,9 @@ Professional One-on-One Conflict Support
                     <li>Understanding positions and underlying interests</li>
                     <li>Recognizing communication barriers</li>
                     <li>Preparing for difficult conversations</li>
+                    <li>Understanding conflict and escalation</li>
+                    <li>Exploring competing personal needs and values</li>
+                    <li>Examining boundaries and relational expectations</li>
                 </ul>
             </div>
 
@@ -417,12 +444,37 @@ Professional One-on-One Conflict Support
                     <li>Managing emotions during conflict</li>
                     <li>Developing communication strategies</li>
                     <li>Determining whether mediation may be appropriate</li>
+                    <li>Recognizing personal choices and accountability</li>
+                    <li>Identifying negotiation alternatives and possible outcomes</li>
+                    <li>Exploring options while preserving personal autonomy</li>
                 </ul>
             </div>
         </div>
 
     </div>
 
+</section>
+
+<section id="coaching-versus-mediation">
+  <h2>Conflict Coaching and Mediation</h2>
+  <div class="panel">
+<div class="two-column"><div><h3>Conflict Coaching</h3>    <ul>
+      <li>One participant</li>
+      <li>Individual reflection and preparation</li>
+      <li>Individual communication development</li>
+      <li>Other parties need not participate</li>
+      <li>No requirement to contact another party</li>
+    </ul>
+</div><div><h3>Mediation</h3>    <ul>
+      <li>Two or more participants</li>
+      <li>Facilitated dialogue and shared exploration</li>
+      <li>Communication between participants</li>
+      <li>Participation of relevant parties is generally necessary</li>
+      <li>Opportunity for direct dialogue</li>
+    </ul>
+</div></div>    <p>Both services support participant-directed decision-making, respect and understanding.</p>
+
+  </div>
 </section>
 
 <section id="what-it-is-not">
@@ -444,6 +496,7 @@ Professional One-on-One Conflict Support
                     <li>Counseling</li>
                     <li>Mental health treatment</li>
                     <li>Crisis intervention</li>
+                    <li>Emergency response or specialized domestic violence intervention</li>
                 </ul>
             </div>
 
@@ -472,7 +525,7 @@ Professional One-on-One Conflict Support
     <details>
         <summary>What is Conflict Coaching?</summary>
         <p>
-            Conflict Coaching is a confidential, one-on-one service that helps individuals prepare for difficult conversations, better understand conflict, strengthen communication skills, and determine the most constructive path forward.
+            Conflict Coaching is a private, one-on-one service that helps individuals prepare for difficult conversations, better understand conflict, strengthen communication skills, and determine the most constructive path forward.
         </p>
     </details>
 
@@ -486,7 +539,7 @@ Professional One-on-One Conflict Support
     <details>
         <summary>Is Conflict Coaching confidential?</summary>
         <p>
-            Yes. Conversations are intended to remain confidential, subject to applicable legal and ethical limitations.
+            Information is handled privately, subject to applicable law and the terms and limitations explained before services begin. Conflict Coaching should not be assumed to carry the same legal confidentiality protections as mediation.
         </p>
     </details>
 
@@ -504,6 +557,42 @@ Professional One-on-One Conflict Support
         </p>
     </details>
 
+  <details>
+    <summary>Do I need to be involved in a serious conflict?</summary>
+    <p>No. Conflict Coaching may be helpful whenever you want to better understand a situation, strengthen communication, prepare for a conversation or explore your options.</p>
+  </details>
+  <details>
+    <summary>Does the other person need to participate?</summary>
+    <p>No. Conflict Coaching is an individual service. Another person’s participation or permission is not required.</p>
+  </details>
+  <details>
+    <summary>What if I do not know where to begin?</summary>
+    <p>You do not need to arrive with a prepared explanation or specific objective. We can begin with whatever concerns you feel comfortable discussing.</p>
+  </details>
+  <details>
+    <summary>Can we meet virtually or in person?</summary>
+    <p>Yes. Both appointment formats are available, subject to appropriate arrangements and mutual availability.</p>
+  </details>
+  <details>
+    <summary>Are evening and weekend appointments available?</summary>
+    <p>Flexible scheduling may include morning, afternoon, evening and weekend appointments, depending on availability.</p>
+  </details>
+  <details>
+    <summary>Do I have to follow your recommendations?</summary>
+    <p>No. Conflict Coaching supports your ability to explore options and make informed decisions. You retain responsibility for your choices.</p>
+  </details>
+  <details>
+    <summary>Can I schedule more than one session?</summary>
+    <p>Yes. Conflict Coaching may consist of a single conversation or recurring appointments, depending on your individual needs.</p>
+  </details>
+  <details>
+    <summary>Can I call outside normal business hours?</summary>
+    <p>The Conflict Support Line accepts calls 24 hours a day. Immediate response is not guaranteed, and the line is not an emergency response service.</p>
+  </details>
+  <details>
+    <summary>Is Conflict Coaching appropriate when abuse or threats are involved?</summary>
+    <p>Safety takes priority. Conflict Coaching is not a substitute for specialized domestic violence services, emergency assistance or professional mental health care. Appropriate referrals may be necessary.</p>
+  </details>
 </section>
   
 <section id="resources">
@@ -528,49 +617,41 @@ Professional One-on-One Conflict Support
 </section>
 
 <section id="begin-process">
-
-    <h2>Begin the Process</h2>
-
-    <div class="panel">
-
-        <p>
-            Ready to prepare for a difficult conversation?
-        </p>
-
-        <p>
-            You do not have to wait until conflict escalates. Conflict Coaching offers a confidential space to better understand your situation, strengthen communication, and prepare for meaningful conversations.
-        </p>
-
-        <div class="action-grid">
-
-            <div class="action-card">
-                <h3>Client Portal</h3>
-                <p>Complete your Conflict Coaching intake documents.</p>
-                <a href="/client-portal/#conflict-coaching">Begin Intake</a>
-            </div>
-
-            <div class="action-card">
-                <h3>Schedule</h3>
-                <p>Book your consultation using Calendly.</p>
-                <a href="https://calendly.com/harringtonmediation-jqxw/30min" target="_blank" rel="noopener">Calendly</a>
-            </div>
-
-            <div class="action-card">
-                <h3>Payment</h3>
-                <p>Secure online payment portal.</p>
-                <a href="../pay/">Payment Center</a>
-            </div>
-
-            <div class="action-card">
-                <h3>Questions?</h3>
-                <p>Contact Robert directly.</p>
-                <a href="mailto:harringtonmediation@yahoo.com">Email</a>
-            </div>
-
-        </div>
-
+  <h2>Begin the Process</h2>
+  <div class="panel">
+    <p>You do not have to wait until conflict escalates. Begin with a conversation about your concerns, preferred appointment format and availability.</p>
+    <p>Session fees and arrangements are discussed before professional coaching services begin. The Conflict Support Line is separate from scheduled paid coaching appointments.</p>
+<div class="action-grid">
+    <div class="action-card">
+      <h3>Client Portal</h3>
+      <p>Review client resources and complete documents when instructed.</p>
+      <a href="/client-portal/#conflict-coaching">Visit Portal</a>
     </div>
-
+    <div class="action-card">
+      <h3>Schedule</h3>
+      <p>Request a consultation using Calendly.</p>
+      <a href="https://calendly.com/harringtonmediation-jqxw/30min" target="_blank" rel="noopener noreferrer">Schedule</a>
+    </div>
+    <div class="action-card">
+      <h3>Call</h3>
+      <p>Discuss your needs and availability.</p>
+      <a href="tel:+14436805576">Call Robert</a>
+    </div>
+    <div class="action-card">
+      <h3>Questions?</h3>
+      <p>Contact Harrington Mediation directly.</p>
+      <a href="mailto:harringtonmediation@yahoo.com">Email</a>
+    </div>
+</div>
+  </div>
+</section>
+<section id="learning-library">
+  <h2>Continue Developing Your Skills</h2>
+  <div class="panel">
+    <p>Explore the Harrington Mediation Learning Library for educational resources, personal reflection questions and practical techniques related to conflict, communication, listening, relationships and emotional awareness.</p>
+    <p>These resources may be explored independently or used to complement your Conflict Coaching experience.</p>
+<a class="request-button" href="/learning-library/">Explore the Learning Library</a>
+  </div>
 </section>
 
 <section id="share-page">
@@ -582,7 +663,7 @@ Professional One-on-One Conflict Support
             If you know someone who may benefit from one-on-one conflict support, you are welcome to share this page.
         </p>
 
-        <button class="share-button" id="share-conflict-coaching-page">
+        <button class="share-button" id="share-conflict-coaching-page" type="button">
             🔗 Share This Page
         </button>
     </div>
@@ -630,8 +711,12 @@ if (shareConflictCoachingPage) {
                 console.log("Share canceled or unavailable.");
             }
         } else {
-            await navigator.clipboard.writeText(window.location.href);
-            alert("Conflict Coaching page link copied.");
+            try {
+                await navigator.clipboard.writeText(window.location.href);
+                alert("Conflict Coaching page link copied.");
+            } catch (error) {
+                window.prompt("Copy this page link:", window.location.href);
+            }
         }
     });
 }
@@ -641,7 +726,15 @@ const menuPanel = document.getElementById("menu-panel");
 
 if (menuToggle && menuPanel) {
     menuToggle.addEventListener("click", function () {
-        menuPanel.classList.toggle("open");
+        const open = menuPanel.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape" && menuPanel.classList.contains("open")) {
+            menuPanel.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.focus();
+        }
     });
 }
 </script>
