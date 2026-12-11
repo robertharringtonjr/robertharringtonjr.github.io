@@ -11,7 +11,7 @@
 
     <meta
         name="description"
-        content="The Mediation Stewardship Project advances conflict literacy by making active listening, constructive communication, negotiation, and mediation-informed skills practical tools for everyday life."
+        content="The Mediation Stewardship Project, an educational initiative of Harrington Mediation LLC, advances conflict, communication, emotional and relational literacy through workshops, youth programming, workplace development and relationship education."
     >
 
     <title>
@@ -638,6 +638,24 @@
         }
 
         
+
+        .stat-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;text-align:center;}
+        .stat-grid strong {font-size:2rem;color:var(--green);}
+        .curriculum-note {text-align:center;color:var(--muted);}
+        .fee-details {margin-top:20px;}
+        .fee-details summary {cursor:pointer;font-weight:bold;color:var(--navy);padding:12px 0;}
+        .fee-table {width:100%;border-collapse:collapse;}
+        .fee-table th,.fee-table td {padding:10px;border-bottom:1px solid var(--line);text-align:left;}
+        .fee-table td {text-align:right;white-space:nowrap;}
+        #project-inquiry-form select {width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font:inherit;color:var(--ink);}
+        #project-inquiry-form .consent-label {display:flex;gap:10px;align-items:flex-start;font-weight:normal;}
+        #project-inquiry-form .consent-label input {width:auto;margin-top:7px;}
+        #project-form-error {color:#8b2424;}
+        button:disabled {opacity:.65;cursor:wait;}
+        [id] {scroll-margin-top:110px;}
+        @media(max-width:1100px) {.project-navigation-inner {flex-wrap:wrap;} .menu-toggle {display:inline-block;} .project-menu {display:none;width:100%;} .project-menu.open {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:60vh;overflow:auto;}}
+        @media(max-width:700px) {.stat-grid {grid-template-columns:repeat(2,minmax(0,1fr));} .project-menu.open {grid-template-columns:1fr;} .fee-table th,.fee-table td {padding:8px 4px;} }
+        @media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto;}}
     </style>
 </head>
 
@@ -680,7 +698,7 @@
 
         <a
             href="/mediation-stewardship/"
-            class="project-home project-nav-link"
+            class="project-name project-home project-nav-link" aria-current="page"
         >
             Project Home
         </a>
@@ -700,6 +718,9 @@
             id="project-menu"
         >
 
+            <a href="#instructional-curriculum">Course Catalog</a>
+            <a href="#workplace-development">Workplace Development</a>
+            <a href="#relationship-education">Relationship Education</a>
             <a href="/mediation-stewardship/#mission">
     Mission
 </a>
@@ -773,7 +794,7 @@
         >
 
         <p class="eyebrow">
-            An Initiative of Harrington Mediation
+            An Educational Initiative of Harrington Mediation LLC
         </p>
 
         <h1>
@@ -846,6 +867,8 @@
             individuals, families, schools, organizations, and communities
             communicate more constructively before conflict becomes crisis.
         </p>
+        <p>Through educational presentations, interactive workshops, youth programming, workplace professional development, relationship education, domestic violence awareness, and accessible learning resources, the Mediation Stewardship Project encourages individuals to become more intentional participants in their relationships, organizations, and communities.</p>
+        <p>Our educational approach emphasizes conflict literacy, communication literacy, emotional literacy, relational awareness, personal accountability, and the development of practical skills that extend beyond the mediation room.</p>
 
     </div>
 
@@ -911,6 +934,10 @@
 
 </section>
 
+<section id="instructional-curriculum" class="content-section page-container">
+<div class="section-heading"><h2>Education for Everyday Life</h2><hr class="gold-rule"><p>A growing instructional curriculum designed to strengthen the way individuals understand themselves, communicate with others, and navigate conflict.</p></div>
+<div class="stat-grid"><div class="mission-card"><strong>5</strong><p>Instructional divisions</p></div><div class="mission-card"><strong>37</strong><p>Curriculum editions</p></div><div class="mission-card"><strong>25</strong><p>Distinct educational topics</p></div><div class="mission-card"><strong>30+</strong><p>Hours of developed instruction</p></div></div><p class="curriculum-note">35 developed presentations and two youth adaptations in development. Curriculum editions include adaptations of shared topics.</p><div class="branch-grid"><article class="branch-card" id="extended-presentations"><h3>Division I — Extended Instructional Presentations</h3><p><strong>11 editions</strong></p><p>Comprehensive education for adults, young adults, communities and professional audiences.</p></article><article class="branch-card" id="short-presentations"><h3>Division II — Short-Format Presentations</h3><p><strong>5 editions</strong></p><p>Focused educational experiences for introductory workshops, conferences and community events.</p></article><article class="branch-card" id="youth-programming"><h3>Division III — Youth Educational Programming</h3><p><strong>7 editions</strong></p><p>Age-appropriate education for children and adolescents, including two editions in development.</p></article><article class="branch-card" id="workplace-development"><h3>Division IV — Workplace Professional Development</h3><p><strong>2 editions</strong></p><p>Workplace communication, professional relationships and constructive conflict management, including Before HR and Workplace Interactions. Education does not replace HR procedures, required reporting or safety policies.</p></article><article class="branch-card" id="relationship-education"><h3>Division V — Intimate Relationships &amp; Domestic Violence Awareness</h3><p><strong>12 editions</strong></p><p>Relationship literacy, boundaries, accountability, autonomy and domestic violence awareness. Educational programming is not therapy, crisis intervention or certified domestic violence intervention. Specialized delivery requires appropriate practitioner review and attention to participant safety.</p></article></div><p class="curriculum-note">Individual presentations, customized workshops and recurring instructional engagements are available. The complete course catalog is being prepared.</p><div class="button-row"><a class="button" href="#project-inquiry">Request Course Information</a><a class="button" href="#instructional-fees">View Instructional Fees</a></div></section>
+
 <section class="content-section page-container">
 
     <div class="section-heading">
@@ -972,8 +999,7 @@
             </h3>
 
             <p>
-                Age-appropriate conflict-literacy education for middle
-                schools, high schools, colleges, and youth organizations.
+                Age-appropriate conflict literacy, communication, emotional awareness, and relationship education for children, adolescents, and young adults. Programming supports elementary schools, middle schools, high schools, youth organizations, colleges, and community-based educational initiatives.
             </p>
 
             <a href="/mediation-stewardship/youth-initiative/">
@@ -989,9 +1015,7 @@
             </h3>
 
             <p>
-                A developing non-emergency resource for people who need help
-                preparing for difficult conversations or identifying an
-                appropriate next step.
+                A non-emergency resource for individuals seeking support understanding conflict, preparing for difficult conversations, or identifying constructive next steps. Calls accepted 24 hours a day; immediate assistance cannot be guaranteed. <a href="tel:+14436805576">443-680-5576</a>. For emergencies call 911; for suicide or mental health crisis support call or text 988.
             </p>
 
             <a href="/mediation-stewardship/conflict-support-line/">
@@ -1007,8 +1031,7 @@
             </h3>
 
             <p>
-                Articles, videos, guides, workshop materials, and public
-                reflections that support continued learning.
+                Independent learning through Learn, Reflect, and Practice &amp; Apply, articles, reflections and approved downloadable educational resources. <a href="/learning-library/">Visit the Learning Library</a>.
             </p>
 
             <a href="/mediation-stewardship/learning-and-resources/">
@@ -1026,7 +1049,7 @@
             <p>
                 Opportunities for schools, nonprofits, churches, businesses,
                 civic leaders, peacebuilding organizations, and sponsors to
-                collaborate with and support the project.
+                collaborate with and support the project through educational programming, recurring engagements and sponsorship opportunities.
             </p>
 
             <a href="/mediation-stewardship/partners-and-sponsors/">
@@ -1035,6 +1058,9 @@
 
         </article>
 
+        <article class="branch-card"><h3>Instructional Course Catalog</h3><p>Explore educational topics across five instructional divisions. The full catalog is being prepared.</p><a href="#instructional-curriculum">Explore Curriculum →</a></article>
+        <article class="branch-card"><h3>Workplace Professional Development</h3><p>Workplace communication, professional relationships and constructive conflict management.</p><a href="#workplace-development">Explore Workplace Education →</a></article>
+        <article class="branch-card"><h3>Relationship Education</h3><p>Healthy relationships, boundaries, accountability and domestic violence awareness.</p><a href="#relationship-education">Explore Relationship Education →</a></article>
     </div>
 
 </section>
@@ -1070,7 +1096,7 @@
             </p>
 
             <p class="relationship-note">
-                The project is an independent Harrington Mediation initiative
+                The project is an independent Harrington Mediation LLC initiative
                 that welcomes opportunities to contribute educational
                 programming alongside community peacebuilding efforts,
                 including the Baltimore Peace Movement.
@@ -1092,6 +1118,8 @@
     </div>
 
 </section>
+
+<section id="instructional-fees" class="content-section page-container"><div class="section-heading"><h2>Bring Educational Programming to Your Organization</h2><hr class="gold-rule"></div><div class="panel"><p>Instructional services are available for schools, businesses, nonprofit organizations, government agencies, community groups, professional associations and other interested organizations.</p><p>Programming may be arranged as individual presentations, customized workshops, half-day or full-day educational experiences, and recurring instructional engagements.</p><details class="fee-details"><summary>View Instructional Fee Schedule</summary><table class="fee-table"><thead><tr><th scope="col">Service</th><th scope="col">Fee</th></tr></thead><tbody><tr><th scope="row">30-minute presentation</th><td>$100</td></tr><tr><th scope="row">60-minute presentation</th><td>$200</td></tr><tr><th scope="row">90-minute presentation</th><td>$275</td></tr><tr><th scope="row">2-hour workshop</th><td>$350</td></tr><tr><th scope="row">3-hour workshop</th><td>$500</td></tr><tr><th scope="row">4-hour program</th><td>$650</td></tr><tr><th scope="row">8-hour program</th><td>$1,200</td></tr><tr><th scope="row">Customized curriculum development</th><td>$100/hr</td></tr><tr><th scope="row">Additional instructional time</th><td>$150/hr</td></tr><tr><th scope="row">Recurring engagements</th><td>Negotiable</td></tr></tbody></table><p><strong>Group participation:</strong> Standard instructional fees include up to 15 participants. Each additional group of up to 15 participants adds $50.</p><p>Customized programming, recurring engagements and reduced-fee arrangements may be negotiated. Contact Harrington Mediation for durations not listed. Final scope, attendance and fees are confirmed before delivery.</p></details><div class="button-row"><a class="button" href="#project-inquiry">Request Educational Programming</a><a class="button" href="/organizations/">Organizational Services</a></div></div></section>
 
 <section class="content-section page-container">
 
@@ -1197,6 +1225,8 @@
                 name="phone"
             >
 
+            <label for="project-interest">Area of Interest (Optional)</label>
+            <select id="project-interest" name="interest"><option value="">Select an area of interest</option><option>General information</option><option>Educational presentations and workshops</option><option>Youth programming</option><option>Workplace professional development</option><option>Relationship education</option><option>Customized curriculum development</option><option>Recurring instructional engagements</option><option>Partnerships and sponsorships</option><option>Learning resources</option><option>Stay informed</option><option>Other</option></select>
             <label for="project-message">
                 Message
             </label>
@@ -1209,6 +1239,8 @@
                 placeholder="Ask a question about the project, request a workshop, explore a partnership, express interest in youth programming, share an idea, or simply let us know you'd like to stay connected."
             ></textarea>
 
+            <p>Please avoid submitting confidential case information or sensitive personal records through this general inquiry form.</p>
+            <label class="consent-label"><input type="checkbox" name="announcements_consent" value="yes"> Receive occasional updates and announcements from the Mediation Stewardship Project.</label>
             <div class="button-row">
 
                 <button
@@ -1221,13 +1253,14 @@
             </div>
 
             <p
-                id="project-form-success"
+                id="project-form-success" role="status" aria-live="polite"
                 style="display:none; margin-top:20px;"
             >
                 Thank you for connecting with the Mediation Stewardship Project.
                 Your message has been received, and we appreciate your interest.
             </p>
 
+            <p id="project-form-error" role="alert" hidden></p>
         </form>
 
     </div>
@@ -1244,8 +1277,7 @@
     </p>
 
     <p>
-        An educational and community initiative founded by
-        Harrington Mediation.
+        An educational and community initiative of Harrington Mediation LLC.
     </p>
 
     <p>
@@ -1255,7 +1287,7 @@
     <p>
         Robert Harrington Jr.
         &nbsp;|&nbsp;
-        443-680-5576
+        <a href="tel:+14436805576">443-680-5576</a>
         &nbsp;|&nbsp;
         <a href="mailto:harringtonmediation@yahoo.com">
             harringtonmediation@yahoo.com
@@ -1265,116 +1297,26 @@
 </footer>
 
 <script>
-    const menuToggle =
-        document.getElementById("menu-toggle");
-
-    const projectMenu =
-        document.getElementById("project-menu");
-
-    if (menuToggle && projectMenu) {
-        menuToggle.addEventListener("click", function () {
-            const isOpen =
-                projectMenu.classList.toggle("open");
-
-            menuToggle.setAttribute(
-                "aria-expanded",
-                String(isOpen)
-            );
-        });
-    }
-
-    const normalizePath = function (path) {
-        return path.replace(/\/+$/, "") || "/";
-    };
-
-    const currentPath =
-        normalizePath(window.location.pathname);
-
-    const projectLinks =
-        document.querySelectorAll(".project-nav-link");
-
-    projectLinks.forEach(function (link) {
-        const linkPath =
-            normalizePath(new URL(link.href).pathname);
-
-        if (linkPath === currentPath) {
-            link.setAttribute("aria-current", "page");
-        } else {
-            link.removeAttribute("aria-current");
-        }
-    });
+const menuToggle = document.getElementById('menu-toggle');
+const projectMenu = document.getElementById('project-menu');
+function closeMenu() { projectMenu.classList.remove('open'); menuToggle.setAttribute('aria-expanded','false'); }
+menuToggle.addEventListener('click', () => menuToggle.setAttribute('aria-expanded', String(projectMenu.classList.toggle('open'))));
+document.addEventListener('keydown', e => { if(e.key === 'Escape' && projectMenu.classList.contains('open')) {closeMenu();menuToggle.focus();} });
+projectMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+const form = document.getElementById('project-inquiry-form');
+const success = document.getElementById('project-form-success');
+const errorMessage = document.getElementById('project-form-error');
+const submit = form.querySelector('button[type="submit"]');
+form.addEventListener('submit', async event => {
+ event.preventDefault(); if(submit.disabled) return;
+ success.style.display='none'; errorMessage.hidden=true; submit.disabled=true;
+ try {
+  const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+  if(!response.ok) throw new Error('Submission failed');
+  form.reset(); success.style.display='block';
+ } catch(error) {errorMessage.textContent='Unable to submit your message. Please try again or contact harringtonmediation@yahoo.com.';errorMessage.hidden=false;}
+ finally {submit.disabled=false;}
+});
 </script>
-<script>
-const projectInquiryForm =
-    document.getElementById("project-inquiry-form");
-
-const projectFormSuccess =
-    document.getElementById("project-form-success");
-
-if (projectInquiryForm) {
-
-    projectInquiryForm.addEventListener(
-        "submit",
-        async function (event) {
-
-            event.preventDefault();
-
-            const formData =
-                new FormData(projectInquiryForm);
-
-            try {
-
-                const response =
-                    await fetch(
-                        projectInquiryForm.action,
-                        {
-                            method: "POST",
-                            body: formData,
-                            headers: {
-                                "Accept": "application/json"
-                            }
-                        }
-                    );
-
-                if (response.ok) {
-
-                    projectInquiryForm.reset();
-
-                    if (projectFormSuccess) {
-
-                        projectFormSuccess.style.display =
-                            "block";
-
-                        projectFormSuccess.scrollIntoView({
-                            behavior: "smooth",
-                            block: "center"
-                        });
-
-                    }
-
-                } else {
-
-                    alert(
-                        "There was a problem submitting your message. Please try again."
-                    );
-
-                }
-
-            } catch (error) {
-
-                alert(
-                    "Unable to submit your message at this time. Please try again later."
-                );
-
-            }
-
-        }
-    );
-
-}
-</script>
-
-    
 </body>
-
 </html>
