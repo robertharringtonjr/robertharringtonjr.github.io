@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Robert Harrington Jr.</title>
+    <meta name="description" content="Robert Harrington Jr., mediator, author and educator in Baltimore, Maryland. Explore Harrington Mediation, conflict literacy education, publications and the Learning Library.">
 
 <style>
     :root {
@@ -422,8 +423,7 @@
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
     }
 
-    .floating-contact:hover .floating-menu,
-    .floating-contact:focus-within .floating-menu {
+    .floating-contact .floating-menu:not([hidden]) {
         display: flex;
     }
 
@@ -542,7 +542,7 @@
     
 <div class="universal-menu">
 
-    <button class="menu-toggle" id="menu-toggle">
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="menu-panel" aria-expanded="false">
         ☰ Menu
     </button>
 
@@ -553,6 +553,7 @@
     <a href="/organizations/">Organizations &amp; Businesses</a>
     <a href="/notary/">Maryland Notary</a>
     <a href="/learning-library/">Learning Library</a>
+    <a href="/mediation-stewardship/">Mediation Stewardship Project</a>
     <a href="/client-portal/">Client Portal</a>
     <a href="/excursions/">Harrington Excursions</a>
     <a href="/#publications">Publications</a>
@@ -578,7 +579,7 @@
             </p>
 
             <p>
-                Through mediation, writing, and educational content, he encourages curiosity, dialogue, and the belief that understanding precedes resolution.
+                As the founder of Harrington Mediation LLC and the Mediation Stewardship Project, he provides mediation, conflict literacy education, and professional development. Through mediation, writing, and educational content, he encourages curiosity, dialogue, and the belief that understanding precedes resolution.
             </p>
 
         </div>
@@ -604,17 +605,16 @@
             <h3>Mediation Stewardship Project</h3>
 
             <p>
-                The Mediation Stewardship Project is a public education
-                initiative working to make conflict literacy, active
-                listening, constructive communication, and
-                mediation-informed skills more accessible in everyday life.
+                The Mediation Stewardship Project is an educational initiative of
+                Harrington Mediation LLC working to make conflict, communication,
+                emotional, and relational literacy more accessible in everyday life.
             </p>
 
             <p>
-                Through workshops, youth programming, educational resources,
-                community partnerships, and the Conflict Support Line, the
-                project seeks to help people navigate disagreement before
-                conflict becomes crisis.
+                Through workshops, youth programming, workplace professional development,
+                relationship education, domestic violence awareness, educational resources,
+                community partnerships, and the Conflict Support Line, the project seeks
+                to help people navigate disagreement before conflict becomes crisis.
             </p>
 
             <p class="philosophy-line">
@@ -873,6 +873,8 @@
     </details>
 
 
+</section>
+
 <section id="conflict-coaching">
 
   <h2>Conflict Coaching</h2>
@@ -886,7 +888,7 @@
   </p>
 
   <p>
-    <a href="Conflict-coaching/" class="button">
+    <a href="/Conflict-coaching/" class="button">
       Conflict Coaching
     </a>
   </p>
@@ -902,17 +904,31 @@
     </p>
 
     <p>
-        Learn more about organizational mediation services, referral partnerships, and collaborative opportunities.
+        Learn more about organizational mediation services, conflict literacy workshops, workplace professional development, customized educational programming, referral partnerships, and collaborative opportunities.
     </p>
 
     <p>
-        <a href="organizations/" class="button">
+        <a href="/organizations/" class="button">
             Organizations & Businesses
         </a>
     </p>
 
 </section>
     
+<section id="learning-library">
+
+    <h2>Learning Library</h2>
+
+    <p>
+        The Learning Library brings together educational articles, professional reflections,
+        and resources exploring conflict literacy, communication, relationships,
+        and the pursuit of understanding.
+    </p>
+
+    <p>
+        <a href="/learning-library/" class="button">Explore the Learning Library</a>
+    </p>
+
 </section>
 
 <section id="publications">
@@ -1117,14 +1133,14 @@
 
 <div class="floating-contact">
 
-    <button class="floating-main-button">
+    <button class="floating-main-button" type="button" id="floating-menu-toggle" aria-controls="floating-menu" aria-expanded="false">
         Connect
     </button>
 
-    <div class="floating-menu">
+    <div class="floating-menu" id="floating-menu" hidden>
         <a href="#contact">Contact Robert</a>
-        <a href="mediation-services/">Mediation Services</a>
-        <a href="notary/">Notary Services</a>
+        <a href="/mediation-services/">Mediation Services</a>
+        <a href="/notary/">Notary Services</a>
         <a href="#stay-connected">Stay Connected</a>
         <a href="#" id="share-page-link">🔗 Share Page</a>    
     </div>
@@ -1214,8 +1230,12 @@ if (sharePageLink) {
         console.log("Share canceled or unavailable.");
       }
     } else {
-      await navigator.clipboard.writeText(window.location.href);
-      alert("Page link copied.");
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        alert("Page link copied.");
+      } catch (error) {
+        alert("Unable to copy the link. Please copy it from your browser address bar.");
+      }
     }
   });
   }
@@ -1224,9 +1244,51 @@ const menuPanel = document.getElementById("menu-panel");
 
 if (menuToggle && menuPanel) {
     menuToggle.addEventListener("click", function () {
-        menuPanel.classList.toggle("open");
+        const isOpen = menuPanel.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
-}    </script>
+}
+
+const floatingToggle = document.getElementById("floating-menu-toggle");
+const floatingMenu = document.getElementById("floating-menu");
+
+if (floatingToggle && floatingMenu) {
+    function setFloatingMenu(open) {
+        floatingMenu.hidden = !open;
+        floatingToggle.setAttribute("aria-expanded", String(open));
+    }
+
+    floatingToggle.addEventListener("click", function () {
+        setFloatingMenu(floatingMenu.hidden);
+    });
+
+    floatingMenu.addEventListener("click", function (event) {
+        if (event.target.closest("a")) {
+            setFloatingMenu(false);
+        }
+    });
+
+    document.addEventListener("click", function (event) {
+        if (!event.target.closest(".floating-contact")) {
+            setFloatingMenu(false);
+        }
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            if (!floatingMenu.hidden) {
+                setFloatingMenu(false);
+                floatingToggle.focus();
+            }
+            if (menuPanel && menuToggle && menuPanel.classList.contains("open")) {
+                menuPanel.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.focus();
+            }
+        }
+    });
+}
+    </script>
 
 </body>
 </html>
