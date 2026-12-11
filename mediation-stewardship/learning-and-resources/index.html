@@ -12,7 +12,7 @@
 
     <meta
         name="description"
-        content="Learning and Resources from the Mediation Stewardship Project, including conflict-literacy articles, guides, youth materials, videos, research, and educational tools."
+        content="Explore conflict literacy articles, independent learning, practical communication resources and instructional opportunities from the Mediation Stewardship Project, an initiative of Harrington Mediation LLC."
     >
 
     <title>
@@ -523,6 +523,18 @@
             }
         }
 
+    
+        /* Resource interaction and accessibility */
+        .resource-grid { align-items: start; }
+        details.resource-card { display: block; min-height: 0; }
+        .resource-card summary { cursor: pointer; color: var(--navy); }
+        .resource-card summary h3 { display: inline; }
+        .resource-content { margin-top: 16px; }
+        .resource-content .resource-link { margin-top: 12px; }
+        .resource-status { color: var(--muted); }
+        section[id], main[id] { scroll-margin-top: 140px; }
+        @media (max-width: 900px) { .project-menu.open { max-height: 60vh; overflow-y: auto; } }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
 
 </head>
@@ -688,8 +700,7 @@
         <hr class="gold-rule">
 
         <p>
-            This page will become the central educational resource hub for
-            the Mediation Stewardship Project.
+            The Learning &amp; Resources page serves as the central educational resource hub for the Mediation Stewardship Project.
         </p>
 
     </div>
@@ -697,16 +708,11 @@
     <div class="panel">
 
         <p>
-            The Learning &amp; Resources page will provide articles,
-            downloadable tools, videos, workshop materials, youth resources,
-            research summaries, and public education designed to help people
-            continue learning independently.
+            Through educational articles, practical tools, instructional resources, videos, and related learning platforms, individuals and organizations are encouraged to continue developing their understanding of conflict, communication, and relationships.
         </p>
 
         <p>
-            Materials will be added and organized as the initiative develops.
-            The categories below establish the page structure and will later
-            contain direct links, downloads, videos, and featured content.
+            This collection will continue to grow as new articles, reflections, downloadable materials, and educational resources are developed.
         </p>
 
     </div>
@@ -727,21 +733,14 @@
         <hr class="gold-rule">
 
         <p>
-            Each category will eventually contain dedicated educational
-            materials and direct access links.
+            Select a category to explore its resources and available learning opportunities.
         </p>
 
     </div>
 
     <div class="resource-grid">
 
-        <article class="resource-card">
-
-    <h3>
-        Conflict-Literacy Articles
-    </h3>
-
-    <p>
+        <details class="resource-card"><summary><h3>Conflict-Literacy Articles</h3></summary><div class="resource-content"><p>
         Short, practical articles introducing foundational conflict
         concepts, communication dynamics, mediation principles, and
         constructive approaches to disagreement.
@@ -752,17 +751,9 @@
         class="button resource-link"
     >
         Explore Articles
-    </a>
+    </a></div></details>
 
-</article>
-
-        <article class="resource-card">
-
-            <h3>
-                Downloadable Guides &amp; Handouts
-            </h3>
-
-            <p>
+        <details class="resource-card"><summary><h3>Downloadable Guides &amp; Handouts</h3></summary><div class="resource-content"><p>
                 Practical guides, worksheets, reflection tools, checklists,
                 and handouts for individuals, families, students, and
                 organizations.
@@ -770,17 +761,9 @@
 
             <span class="resource-status">
                 Downloads Coming Soon
-            </span>
+            </span></div></details>
 
-        </article>
-
-        <article class="resource-card">
-
-            <h3>
-                Workshop Companion Materials
-            </h3>
-
-            <p>
+        <details class="resource-card"><summary><h3>Workshop Companion Materials</h3></summary><div class="resource-content"><p>
                 Participant resources, discussion prompts, exercises,
                 follow-up materials, and tools connected to Conflict
                 Literacy Workshops.
@@ -788,17 +771,9 @@
 
             <span class="resource-status">
                 Materials Coming Soon
-            </span>
+            </span><a class="resource-link" href="/mediation-stewardship/conflict-literacy-workshops/">Explore Conflict Literacy Workshops</a></div></details>
 
-        </article>
-
-        <article class="resource-card">
-
-    <h3>
-        The Hidden Mediator Series
-    </h3>
-
-    <p>
+        <details class="resource-card"><summary><h3>The Hidden Mediator Series</h3></summary><div class="resource-content"><p>
         Short, scenario-based articles revealing how ordinary people
         already use mediation-informed behaviors in everyday life.
     </p>
@@ -808,70 +783,34 @@
         class="button resource-link"
     >
         Explore Articles
-    </a>
+    </a></div></details>
 
-</article>
-
-        <article class="resource-card">
-
-            <h3>
-                Active-Listening Resources
-            </h3>
-
-            <p>
+        <details class="resource-card"><summary><h3>Active-Listening Resources</h3></summary><div class="resource-content"><p>
                 Tools explaining reflective listening, clarification,
                 summarizing, curiosity, perspective-taking, and barriers
                 to understanding.
             </p>
 
-            <span class="resource-status">
-                Resources Coming Soon
-            </span>
+            <p>Listen to understand rather than solely to respond. Allow the speaker to finish, reflect what you heard, and ask a clarifying question before offering your own perspective.</p><p><strong>Reflect:</strong> What might another person be trying to communicate beyond their words?</p><a href="/learning-library/">Explore independent learning resources</a></div></details>
 
-        </article>
-
-        <article class="resource-card">
-
-            <h3>
-                Difficult-Conversation Tools
-            </h3>
-
-            <p>
+        <details class="resource-card"><summary><h3>Difficult-Conversation Tools</h3></summary><div class="resource-content"><p>
                 Preparation worksheets, conversation-planning prompts,
                 communication guides, and tools for identifying goals,
                 concerns, and next steps.
             </p>
 
-            <span class="resource-status">
-                Tools Coming Soon
-            </span>
+            <p>Before a difficult conversation, identify your concerns, interests, expectations and desired outcomes. Consider what you can communicate respectfully and what you still need to understand.</p><p><strong>Reflect:</strong> What do I hope the other person understands by the end of this conversation?</p><a href="/learning-library/">Explore independent learning resources</a></div></details>
 
-        </article>
-
-        <article class="resource-card">
-
-            <h3>
-                Videos &amp; Presentations
-            </h3>
-
-            <p>
+        <details class="resource-card"><summary><h3>Videos &amp; Presentations</h3></summary><div class="resource-content"><p>
                 Recorded presentations, short educational videos, workshop
                 introductions, interviews, and public conflict-literacy media.
             </p>
 
             <span class="resource-status">
                 Media Coming Soon
-            </span>
+            </span></div></details>
 
-        </article>
-
-        <article class="resource-card">
-
-            <h3>
-                Research Summaries
-            </h3>
-
-            <p>
+        <details class="resource-card"><summary><h3>Research Summaries</h3></summary><div class="resource-content"><p>
                 Accessible summaries of research concerning communication,
                 mediation, conflict resolution, youth development, and
                 community peacebuilding.
@@ -879,26 +818,16 @@
 
             <span class="resource-status">
                 Research Section Coming Soon
-            </span>
+            </span></div></details>
 
-        </article>
-
-        <article class="resource-card">
-
-            <h3>
-                Reports &amp; Project Findings
-            </h3>
-
-            <p>
+        <details class="resource-card"><summary><h3>Reports &amp; Project Findings</h3></summary><div class="resource-content"><p>
                 Future program reports, workshop findings, participant
                 feedback summaries, evaluations, and public project updates.
             </p>
 
             <span class="resource-status">
                 Future Publication Area
-            </span>
-
-        </article>
+            </span></div></details>
 
     </div>
 
@@ -918,9 +847,7 @@
         <hr class="gold-rule">
 
         <p>
-            The Mediation Stewardship Project will connect visitors to
-            related educational content across the broader Harrington
-            ecosystem.
+            Explore related educational content across the broader Harrington ecosystem.
         </p>
 
     </div>
@@ -934,9 +861,7 @@
             </h3>
 
             <p>
-                Explore educational articles and reflections concerning
-                mediation, communication, conflict, listening,
-                self-determination, accessibility, and relationships.
+                Explore educational articles, professional reflections and independent learning resources concerning mediation, communication, conflict, listening, self-determination, accessibility and relationships. Learn, Reflect, Practice &amp; Apply.
             </p>
 
             <a href="/learning-library/">
@@ -967,6 +892,7 @@
 
 </section>
 
+<section class="content-section page-container" id="instructional-resources"><div class="section-heading"><h2>Continue Learning Through Instruction</h2><hr class="gold-rule"><p>The Mediation Stewardship Project offers educational presentations, interactive workshops, youth programming, professional development and customized instructional experiences.</p></div><div class="featured-grid"><article class="featured-card"><h3>Conflict Literacy Workshops</h3><p>Instructional topics, formats and fee information.</p><a href="/mediation-stewardship/conflict-literacy-workshops/">Explore Workshops</a></article><article class="featured-card"><h3>Youth Initiative</h3><p>Age-appropriate conflict literacy education.</p><a href="/mediation-stewardship/youth-initiative/">Explore Youth Programming</a></article></div></section>
 <section class="content-section page-container">
 
     <div class="development-panel">
@@ -1056,8 +982,7 @@
     </p>
 
     <p>
-        An educational and community initiative founded by
-        Harrington Mediation.
+        An educational and community initiative of Harrington Mediation LLC.
     </p>
 
     <p>
@@ -1067,7 +992,7 @@
     <p>
         Robert Harrington Jr.
         &nbsp;|&nbsp;
-        443-680-5576
+        <a href="tel:+14436805576">443-680-5576</a>
         &nbsp;|&nbsp;
         <a href="mailto:harringtonmediation@yahoo.com">
             harringtonmediation@yahoo.com
@@ -1095,6 +1020,20 @@
         });
     }
 
+    function closeMenu() {
+        projectMenu.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+    }
+    if (menuToggle && projectMenu) {
+        projectMenu.addEventListener("click", function(event) {
+            if (event.target.closest("a")) closeMenu();
+        });
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "Escape" && projectMenu.classList.contains("open")) {
+                closeMenu(); menuToggle.focus();
+            }
+        });
+    }
     const normalizePath = function (path) {
         return path.replace(/\/+$/, "") || "/";
     };
@@ -1109,7 +1048,7 @@
         const linkPath =
             normalizePath(new URL(link.href).pathname);
 
-        if (linkPath === currentPath) {
+        if (linkPath === currentPath && !new URL(link.href).hash) {
             link.setAttribute("aria-current", "page");
         } else {
             link.removeAttribute("aria-current");
