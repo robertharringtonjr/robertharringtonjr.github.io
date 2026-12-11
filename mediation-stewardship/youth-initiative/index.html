@@ -12,7 +12,7 @@
 
     <meta
         name="description"
-        content="The Youth Initiative of the Mediation Stewardship Project helps young people develop conflict literacy, communication, listening, negotiation, and leadership skills."
+        content="Explore youth conflict literacy education, elementary curriculum, adolescent programming and recurring workshops from Harrington Mediation LLC."
     >
 
     <title>
@@ -95,7 +95,7 @@
 
         /* PROJECT NAVIGATION */
 
-.project-navigation-inner {
+.project-navigation {
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -583,7 +583,7 @@
                 display: inline-block;
             }
 
-            .navigation-inner {
+            .project-navigation-inner {
                 flex-wrap: wrap;
             }
 
@@ -609,7 +609,7 @@
                 width: min(100% - 30px, 1080px);
             }
 
-            .navigation-inner {
+            .project-navigation-inner {
                 align-items: stretch;
                 flex-direction: column;
             }
@@ -655,6 +655,15 @@
             }
         }
 
+        [id] { scroll-margin-top: 150px; }
+        details { margin: 12px 0; padding: 16px 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--soft-panel); }
+        summary { cursor: pointer; color: var(--navy); font-weight: bold; }
+        #youth-program-form input[type="checkbox"] { width: auto; margin-right: 8px; }
+        #youth-program-form fieldset { border: 1px solid var(--line); border-radius: 8px; margin: 20px 0; padding: 16px; }
+        #youth-program-form fieldset label { margin: 8px 0; font-weight: normal; }
+        #youth-program-form button:disabled { opacity: .65; cursor: wait; }
+        .project-menu.open { max-height: 60vh; overflow-y: auto; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
 
 </head>
@@ -743,6 +752,9 @@
                 Get Involved
             </a>
 
+            <a href="/mediation-stewardship/#instructional-curriculum">Course Catalog</a>
+            <a href="/mediation-stewardship/#workplace-development">Professional Development</a>
+            <a href="/mediation-stewardship/#relationship-education">Relationship Education</a>
             <a href="/client-portal/">
                 Client Portal
             </a>
@@ -786,11 +798,13 @@
 
         <div class="hero-actions">
 
-            <a href="#program-focus" class="button">
-                Explore the Initiative
+            <a href="#youth-curriculum" class="button">
+                Explore Youth Curriculum
             </a>
 
-           <a href="#youth-program-inquiry" class="button secondary">
+           <a href="#age-groups" class="button secondary">Age-Appropriate Programming</a>
+            <a href="#safeguards" class="button secondary">Educational Safeguards</a>
+            <a href="#youth-program-inquiry" class="button secondary">
                 Discuss Youth Programming
             </a>
 
@@ -883,6 +897,19 @@
 
     </div>
 
+</section>
+
+<section id="youth-curriculum" class="content-section page-container">
+<div class="section-heading"><h2>Explore Youth Curriculum</h2><hr class="gold-rule"></div>
+<div class="panel"><p>Seven youth curriculum editions: five established elementary presentations (100 minutes of instruction) and two adolescent adaptations in development.</p><h3>Elementary education — ages 6–11</h3><details><summary>MSP-001-Y · Learning to Talk and Understand Each Other · 20 minutes</summary><p>Recognizing how words, tone and communication choices influence understanding.</p><h4>Learning objectives</h4><ul><li>Express thoughts and feelings clearly.</li><li>Recognize different communication choices.</li><li>Understand that people may experience the same situation differently.</li></ul><p>No prerequisite instruction required.</p></details>
+<details><summary>MSP-002-Y · Becoming a Better Listener · 20 minutes</summary><p>Developing attentive listening and understanding another perspective.</p><h4>Learning objectives</h4><ul><li>Recognize attentive listening.</li><li>Listen without unnecessary interruption.</li><li>Demonstrate understanding through reflection.</li></ul><p>No prerequisite instruction required.</p></details>
+<details><summary>MSP-003-Y · My Space, My Choices, and Your Choices · 20 minutes</summary><p>Understanding personal space, individual choices and respect for others.</p><h4>Learning objectives</h4><ul><li>Recognize personal boundaries.</li><li>Respect another person’s choices.</li><li>Communicate discomfort and seek appropriate help.</li></ul><p>No prerequisite instruction required.</p></details>
+<details><summary>MSP-004-Y · What to Do When We Disagree · 20 minutes</summary><p>Recognizing disagreement as normal and exploring constructive responses.</p><h4>Learning objectives</h4><ul><li>Recognize disagreements.</li><li>Identify choices during conflict.</li><li>Explore constructive responses.</li></ul><p>No prerequisite instruction required.</p></details>
+<details><summary>MSP-005-Y · Understanding My Big Feelings · 20 minutes</summary><p>Recognizing emotions and developing thoughtful responses.</p><h4>Learning objectives</h4><ul><li>Identify emotions.</li><li>Recognize how emotions influence behavior.</li><li>Explore age-appropriate emotional regulation.</li></ul><p>No prerequisite instruction required.</p></details>
+<h3>Adolescent education</h3><details><summary>MSP-017-Y · Boundaries Versus Rules — Youth Edition</summary><p>In development · Planned 30–45 minutes. Explore personal boundaries, shared expectations, authority, autonomy and attempts to control others. Availability subject to completion and review.</p></details>
+<details><summary>MSP-023-Y · Conflict Is Necessary — Youth Edition</summary><p>In development · Planned 30–45 minutes. Explore how disagreement can contribute to growth, understanding, accountability and healthier relationships. Availability subject to completion and review.</p></details>
+</div>
+</section>
 <section
     id="request-program"
     class="content-section page-container"
@@ -895,7 +922,7 @@
         </h2>
 
         <p>
-            Explore programming for a middle school, high school, college,
+            Explore programming for an elementary school, middle school, high school, college,
             youth organization, leadership program, or community initiative.
         </p>
 
@@ -1028,7 +1055,7 @@
 
     <div class="section-heading">
 
-        <h2>
+        <h2 id="age-groups">
             Age-Appropriate Programming
         </h2>
 
@@ -1037,6 +1064,7 @@
     </div>
 
     <div class="age-grid">
+<article class="age-card"><h3>Elementary School — Ages 6–11</h3><p>Communication, listening, personal space, disagreement and emotional awareness.</p></article>
 
         <article class="age-card">
 
@@ -1110,7 +1138,7 @@
                 <li>Student leadership seminar</li>
                 <li>After-school program</li>
                 <li>College or university presentation</li>
-                <li>Multi-session conflict-literacy series</li>
+                <li>Multi-session conflict-literacy series</li><li>Elementary presentations</li><li>Summer and recreation programs</li><li>Recurring educational engagements</li>
             </ul>
 
         </div>
@@ -1122,7 +1150,7 @@
             </h3>
 
             <ul class="format-list">
-                <li>Realistic conflict scenarios</li>
+                <li>Fictional, age-appropriate conflict scenarios</li><li>Visual presentations</li>
                 <li>Small-group discussion</li>
                 <li>Role-playing exercises</li>
                 <li>Reflection questions</li>
@@ -1136,7 +1164,11 @@
 
 </section>
 
-<section class="content-section page-container">
+<section id="recurring-programming" class="content-section page-container">
+<div class="section-heading"><h2>Education That Grows With Young People</h2><hr class="gold-rule"></div>
+<div class="panel"><p>Youth programming may be delivered through individual presentations or recurring educational engagements. Each established elementary presentation functions independently.</p><h3>Flexible Scheduling</h3><p>Coordinate with school and after-school schedules.</p><h3>Rotating Participation</h3><p>Participants may join without attending previous sessions.</p><h3>Independent Learning</h3><p>No homework or prerequisites are required for established elementary presentations.</p><h3>Continuing Education</h3><p>Organizations may arrange a series of distinct topics over time.</p></div>
+</section>
+<section id="safeguards" class="content-section page-container">
 
     <div class="safeguard-panel">
 
@@ -1156,7 +1188,7 @@
             school policies, adult supervision, participant safety, and
             appropriate referral pathways. Students will not be pressured to
             disclose private experiences or resolve active disputes publicly.
-        </p>
+        </p><ul><li>Coordinate appropriate adult supervision and institutional safeguarding procedures with the host.</li><li>Avoid unnecessary collection of identifying information about minors.</li><li>Use fictional, developmentally appropriate examples and voluntary role-play.</li><li>Consider communication, developmental and accessibility needs.</li><li>Follow applicable reporting obligations and appropriate referral procedures.</li><li>Obtain appropriate authorization before photographing or recording participants.</li></ul>
 
     </div>
 
@@ -1220,6 +1252,22 @@
 </section>
 
 
+<section id="youth-pricing" class="content-section page-container">
+<div class="section-heading"><h2>Youth Programming Fees & Accessibility</h2><hr class="gold-rule"></div>
+<div class="panel"><p>Fees depend on duration, audience size and agreed scope.</p><ul><li>30 minutes — $100</li><li>60 minutes — $200</li><li>90 minutes — $275</li></ul><p>Up to 15 participants are included; each additional group of up to 15 adds $50. Twenty-minute presentations and recurring engagements are individually arranged.</p><p><a href="/mediation-stewardship/conflict-literacy-workshops/#pricing">Complete fee schedule</a> · <a href="/mediation-stewardship/conflict-literacy-workshops/#fee-estimator">Interactive fee estimator</a></p><h3>Supporting Access to Youth Education</h3><p>Sponsor a youth program, support recurring education, or inquire about reduced-fee arrangements. Availability depends on organizational needs and available support.</p><p><a href="/mediation-stewardship/partners-and-sponsors/">Explore Partners &amp; Sponsors</a></p></div>
+</section>
+<section id="youth-faq" class="content-section page-container">
+<div class="section-heading"><h2>Frequently Asked Questions</h2><hr class="gold-rule"></div>
+<details><summary>Do young people need previous conflict literacy education?</summary><p>No. Established elementary presentations function independently.</p></details>
+<details><summary>Can participants attend different sessions?</summary><p>Yes. Programming can accommodate rotating attendance.</p></details>
+<details><summary>Can the curriculum be adapted to different ages?</summary><p>Yes, according to developmental level, audience needs and educational objectives.</p></details>
+<details><summary>Are recurring after-school programs available?</summary><p>Recurring engagements may be arranged with the host.</p></details>
+<details><summary>Are students required to share personal conflicts?</summary><p>No. Private experiences and active disputes need not be disclosed.</p></details>
+<details><summary>Can schools request customized programming?</summary><p>Yes, according to institutional objectives, schedules and participant needs.</p></details>
+<details><summary>Does the program replace school counseling or disciplinary procedures?</summary><p>No. It provides education, not counseling, investigation or crisis intervention.</p></details>
+<details><summary>Are sponsored or reduced-fee programs available?</summary><p>Arrangements may be considered according to organizational needs and available support.</p></details>
+
+</section>
 <section
     id="youth-program-inquiry"
     class="content-section page-container"
@@ -1234,7 +1282,7 @@
         <hr class="gold-rule">
 
         <p>
-            Whether you're exploring programming for a middle school, high school,
+            Whether you're exploring programming for an elementary school, middle school, high school,
             college, youth organization, leadership initiative, or community program,
             we'd be happy to learn more about your goals. Complete the form below to
             request programming, ask questions, or begin the conversation.
@@ -1257,7 +1305,7 @@
     value="Youth Conflict Literacy Initiative"
 >
         <label for="youth-name">
-            Full Name
+            Adult Contact Name
         </label>
 
         <input
@@ -1310,6 +1358,7 @@
             <option value="">
                 Select an age group
             </option>
+            <option>Elementary — ages 6–11</option>
             <option>
                 Middle School
             </option>
@@ -1324,7 +1373,7 @@
             </option>
             <option>
                 Community Youth Program
-            </option>
+            </option><option>Undecided</option>
         </select>
 
         <label for="youth-audience">
@@ -1338,7 +1387,8 @@
             placeholder="Example: 25 students"
         >
 
-        <label for="youth-format">
+        <fieldset><legend>Educational Topics of Interest (Optional)</legend><label><input type="checkbox" name="topics" value="Communication"> Communication</label><label><input type="checkbox" name="topics" value="Listening"> Listening</label><label><input type="checkbox" name="topics" value="Boundaries and personal choices"> Boundaries and personal choices</label><label><input type="checkbox" name="topics" value="Understanding disagreement"> Understanding disagreement</label><label><input type="checkbox" name="topics" value="Emotional awareness"> Emotional awareness</label><label><input type="checkbox" name="topics" value="Leadership and accountability"> Leadership and accountability</label><label><input type="checkbox" name="topics" value="Customized programming"> Customized programming</label><label><input type="checkbox" name="topics" value="Undecided — assistance requested"> Undecided — assistance requested</label></fieldset>
+<label for="youth-format">
             Preferred Program Format
         </label>
 
@@ -1367,22 +1417,30 @@
             <option>
                 Multi-Session Series
             </option>
+            <option>Summer or Recreation Program</option>
             <option>
                 Not Sure Yet
             </option>
         </select>
 
-        <label for="youth-message">
+        <label for="preferred-date">Preferred Date (Optional)</label><input type="date" id="preferred-date" name="preferred-date">
+<label for="youth-message">
             Additional Information
         </label>
 
         <textarea
             id="youth-message"
             name="message"
-            placeholder="Tell us about your school or organization, your goals, preferred dates, audience, or any questions you may have."
+            placeholder="Educational goals, scheduling, accessibility needs, supervision arrangements or questions."
             required
         ></textarea>
 
+        <fieldset><legend>Optional preferences</legend>
+<label><input type="checkbox" name="recurring" value="Yes"> Interested in recurring youth programming.</label>
+<label><input type="checkbox" name="sponsorship" value="Yes"> Interested in sponsorship or reduced-fee arrangements.</label>
+<label><input type="checkbox" name="announcements" value="Yes"> Receive occasional project updates and announcements.</label></fieldset>
+<p>This form is intended for adult representatives, parents, guardians and youth-serving organizations. Please do not submit children’s names, confidential student records or sensitive personal information. An inquiry does not confirm a reservation or financial obligation.</p>
+<p id="youth-status" role="status" aria-live="polite"></p>
         <div class="button-row">
 
             <button
@@ -1398,6 +1456,10 @@
 
 </section>
     
+<section id="continue-exploring" class="content-section page-container">
+<div class="section-heading"><h2>Continue Exploring</h2><hr class="gold-rule"></div>
+<div class="panel"><ul><li><a href="/mediation-stewardship/">Project Home</a></li><li><a href="/mediation-stewardship/conflict-literacy-workshops/">Conflict Literacy Workshops</a></li><li><a href="/mediation-stewardship/#instructional-curriculum">Course Catalog</a></li><li><a href="/mediation-stewardship/#workplace-development">Professional Development</a></li><li><a href="/mediation-stewardship/#relationship-education">Relationship Education</a></li><li><a href="/mediation-stewardship/conflict-support-line/">Conflict Support Line</a></li><li><a href="/mediation-stewardship/learning-and-resources/">Learning &amp; Resources</a></li><li><a href="/mediation-stewardship/partners-and-sponsors/">Partners &amp; Sponsors</a></li><li><a href="/client-portal/">Client Portal</a></li></ul></div>
+</section>
 </main>
 
 <footer>
@@ -1413,8 +1475,8 @@
     </p>
 
     <p>
-        An educational and community initiative founded by
-        Harrington Mediation.
+        An educational and community initiative of
+        Harrington Mediation LLC.
     </p>
 
     <p>
@@ -1424,7 +1486,7 @@
     <p>
         Robert Harrington Jr.
         &nbsp;|&nbsp;
-        443-680-5576
+        <a href="tel:+14436805576">443-680-5576</a>
         &nbsp;|&nbsp;
         <a href="mailto:harringtonmediation@yahoo.com">
             harringtonmediation@yahoo.com
@@ -1434,115 +1496,28 @@
 </footer>
 
 <script>
-    const menuToggle =
-        document.getElementById("menu-toggle");
-
-    const projectMenu =
-        document.getElementById("project-menu");
-
-    if (menuToggle && projectMenu) {
-        menuToggle.addEventListener("click", function () {
-            const isOpen =
-                projectMenu.classList.toggle("open");
-
-            menuToggle.setAttribute(
-                "aria-expanded",
-                String(isOpen)
-            );
-        });
-    }
-
-    const normalizePath = function (path) {
-        return path.replace(/\/+$/, "") || "/";
-    };
-
-    const currentPath =
-        normalizePath(window.location.pathname);
-
-    const projectLinks =
-        document.querySelectorAll(".project-nav-link");
-
-    projectLinks.forEach(function (link) {
-        const linkPath =
-            normalizePath(new URL(link.href).pathname);
-
-        if (linkPath === currentPath) {
-            link.setAttribute("aria-current", "page");
-        } else {
-            link.removeAttribute("aria-current");
-        }
-       });
-    
-    const youthProgramForm =
-    document.getElementById("youth-program-form");
-
-const youthFormSuccess =
-    document.getElementById("youth-form-success");
-
-if (youthProgramForm) {
-
-    youthProgramForm.addEventListener(
-        "submit",
-
-        async function (event) {
-
-            event.preventDefault();
-
-            const formData =
-                new FormData(youthProgramForm);
-
-            try {
-
-                const response =
-                    await fetch(
-                        youthProgramForm.action,
-                        {
-                            method: "POST",
-                            body: formData,
-                            headers: {
-                                Accept: "application/json"
-                            }
-                        }
-                    );
-
-                if (response.ok) {
-
-                    youthProgramForm.reset();
-
-                    if (youthFormSuccess) {
-
-                        youthFormSuccess.hidden = false;
-                        youthFormSuccess.style.display = "block";
-
-                        youthFormSuccess.scrollIntoView({
-                            behavior: "smooth",
-                            block: "center"
-                        });
-
-                    }
-
-                } else {
-
-                    alert(
-                        "There was a problem submitting your youth program inquiry. Please try again."
-                    );
-
-                }
-
-            } catch (error) {
-
-                alert(
-                    "Unable to submit your inquiry at this time. Please try again later."
-                );
-
-            }
-
-        }
-
-    );
-
-}
-    });
+const toggle = document.getElementById('menu-toggle');
+const menu = document.getElementById('project-menu');
+function closeMenu(){menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+toggle.addEventListener('click',()=>toggle.setAttribute('aria-expanded',String(menu.classList.toggle('open'))));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape' && menu.classList.contains('open')){closeMenu();toggle.focus();}});
+const current = location.pathname.replace(/index\.html$/,'').replace(/\/+$/,'');
+menu.querySelectorAll('a').forEach(a=>{if(!a.hash && new URL(a.href).pathname.replace(/\/+$/,'')===current)a.setAttribute('aria-current','page');});
+const form=document.getElementById('youth-program-form');
+const status=document.getElementById('youth-status');
+const success=document.getElementById('youth-form-success');
+const submit=form.querySelector('button[type="submit"]');
+form.addEventListener('submit',async e=>{
+ e.preventDefault(); if(submit.disabled)return;
+ success.hidden=true; success.style.display='none'; status.textContent='Submitting inquiry…'; submit.disabled=true;
+ try {const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+ if(!response.ok)throw new Error('Submission failed');
+ form.reset();status.textContent='Inquiry submitted successfully.';success.hidden=false;success.style.display='block';
+ success.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
+ }catch(error){status.textContent='Unable to submit your inquiry. Please try again or contact Harrington Mediation by phone or email.';}
+ finally{submit.disabled=false;}
+});
 </script>
 </body>
 
